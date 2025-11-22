@@ -1,0 +1,11 @@
+<h1>Your Feed</h1>
+
+<% @posts.each do |post| %>
+    <%= link_to post_path(post) do%>
+      <div class="card p-3">
+          <h3><%= post.title %></h3>
+          <p><%= post.body %></p>
+          <p><%= post.user.email %></p>
+      </div>
+    <% end %>
+<% end %>

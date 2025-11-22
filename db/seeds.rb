@@ -15,11 +15,30 @@ user = User.create!(
   password_confirmation: "123123"
   )
 
+puts "creating user"
+user2 = User.create!(
+  email: "admin2@example.com",
+  password: "123123",
+  password_confirmation: "123123"
+  )
+
 puts "creating post"
 Post.create!(
   title: "My first post",
   body: "This is a seeded post",
   user: user
+)
+
+Post.create!(
+  title: "My second post",
+  body: "This is a second seeded post",
+  user: user
+)
+
+Post.create!(
+  title: "My second post",
+  body: "This is a second seeded post",
+  user: user2
 )
 
 puts "done"
